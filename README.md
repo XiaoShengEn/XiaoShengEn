@@ -1,6 +1,6 @@
 ## 🚀 About Me  
 I’m an enthusiastic learner who loves building things that people actually enjoy using. I have hands-on experience in both **frontend and backend development**, as well as strong interest in **UI/UX design**.  
-Currently, I’m focusing on improving my skills in **CodeIgniter**, **Python**, and **Streamlit**, while exploring new tools and frameworks to expand my capabilities as a developer and designer.  
+Currently, I’m focusing on improving my skills in **PHP**, **Python**, and **Javscript**, while exploring new tools and frameworks to expand my capabilities as a developer and designer.  
 
 ## 📂 Featured Projects  
 
